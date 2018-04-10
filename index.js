@@ -1,9 +1,10 @@
 var html = require('choo/html')
 var devtools = require('choo-devtools')
 var choo = require('choo')
+var isBrowser = typeof window !== 'undefined'
 
 var app = choo()
-if (!module.parent) app.use(devtools())
+if (isBrowser) app.use(devtools())
 app.use(countStore)
 app.route('/', mainView)
 
@@ -28,7 +29,7 @@ function countStore (state, emitter) {
   })
 }
 
-if (!module.parent) {
+if (isBrowser) {
   app.mount('body')
 } else {
   print(app.toString("/")) 

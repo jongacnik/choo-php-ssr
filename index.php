@@ -21,7 +21,7 @@
 
   try {
     $choo = [
-      'var module = {parent:true}',
+      'var window = undefined',
       file_get_contents('index.js')
     ];
     $v8->executeString(implode(PHP_EOL, $choo), 'choo-on-server');
