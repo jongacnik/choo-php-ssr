@@ -4,9 +4,9 @@ Example of server rendering a choo app via php
 
 ## Requirements
 
-- PHP >5.6
+- PHP 7.0.0+
 - [PHP v8js Extension](https://github.com/phpv8/v8js)
-- [v8Js ModuleLoader](https://github.com/chenos/v8js-module-loader)
+- [v8js ModuleLoader](https://github.com/chenos/v8js-module-loader)
 
 ## Getting Started
 
