@@ -10,9 +10,7 @@
   use Chenos\V8JsModuleLoader\ModuleLoader;
 
   $loader = new ModuleLoader(__DIR__);
-  $loader->setExtensions('.js');
-  $loader->setEntryDir(__DIR__);
-  $loader->addVendorDir(__DIR__.'/node_modules');
+  $loader->addVendorDir(__DIR__ . '/node_modules');
 
   $v8 = new V8Js();
 
@@ -21,7 +19,7 @@
 
   try {
     $choo = [
-      'var window = undefined',
+      'var window = undefined;',
       file_get_contents('index.js')
     ];
     $v8->executeString(implode(PHP_EOL, $choo), 'choo-on-server');
