@@ -10,8 +10,6 @@
   use Chenos\V8JsModuleLoader\ModuleLoader;
 
   $loader = new ModuleLoader(__DIR__);
-  $loader->setExtensions('.js');
-  $loader->setEntryDir(__DIR__);
   $loader->addVendorDir(__DIR__.'/node_modules');
 
   $v8 = new V8Js();
